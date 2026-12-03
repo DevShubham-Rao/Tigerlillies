@@ -8,9 +8,7 @@
   "provider": "github",
   "codemagic": {},
   "bitrise": {},
-  "ios": {
-    "path": "C:\\Users\\Administrator\\Documents\\GitHub\\Tigerlillies"
-  },
+  "ios": {},
   "flutter": {
     "watch": {}
   },
